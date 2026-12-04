@@ -1,0 +1,18 @@
+- procedures/rekick-jenkins-job.md  # Re-kick any Jenkins job by extracting the original build parameters and re-posting
+- procedures/triage-ci-failure.md  # Systematic CI failure triage: parse the console log, identify the root cause, choose next steps
+- procedures/review-pr-mr.md  # Structured six-phase code review for a GitHub pull request or GitLab merge request
+- procedures/check-cluster-health.md  # Check Kubernetes cluster health: nodes, pods, operators, events, and storage
+- procedures/deploy-service-helm.md  # Deploy a service to the cluster with Helm: chart selection, values, rollback
+- procedures/port-forward-service.md  # Access an in-cluster service from your workstation via kubectl port-forward
+- procedures/file-jira-bug.md  # File a bug in the issue tracker from a CI failure with repro steps and links
+- procedures/post-to-chat.md  # Post a message or result summary to the team chat channel
+- procedures/store-analysis-db.md  # Store triage results in PostgreSQL for trend analysis
+- procedures/rotate-credentials.md  # Rotate an API token in the team vault and update consumers
+- procedures/rollback-deployment.md  # Roll back a deployment to the previous revision and verify stability
+- reference/ci-patterns.md  # Known CI failure patterns, flaky builds and tests, and proven fixes
+- reference/repo-map.md  # Key repositories, their purpose, and which branches matter
+- facts/people.md  # Team roster: who works on which subsystem, timezones, and specialties
+- facts/environments.md  # Known environments and clusters: states, quirks, and access methods
+- facts/oncall.md  # On-call rotation, escalation paths, and paging policy
+- facts/releases.md  # Release calendar, version policy, and freeze windows
+- research/bot-best-practices.md  # Research notes on chat bot integration patterns: webhooks, auth, rate limits
